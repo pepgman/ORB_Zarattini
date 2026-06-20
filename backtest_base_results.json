@@ -1,0 +1,108 @@
+{
+  "metrics": {
+    "total_trades": 14267,
+    "winning_trades": 2046,
+    "losing_trades": 12221,
+    "win_rate": 14.34,
+    "avg_win": 27.45,
+    "avg_loss": -5.41,
+    "profit_factor": 0.85,
+    "total_pnl_net": -9974.29,
+    "max_drawdown_pct": -99.78,
+    "sharpe_ratio": -2.093,
+    "avg_trade_duration_min": 76.2,
+    "avg_trades_per_day": 111.5,
+    "max_trades_per_day": 320,
+    "unique_tickers": 385,
+    "long_trades": 7203,
+    "short_trades": 7064,
+    "exit_reasons": {
+      "stop": 12089,
+      "eod": 2178
+    },
+    "top_winners": {
+      "SOLV": {
+        "trades": 30,
+        "pnl": 845.92
+      },
+      "TSLA": {
+        "trades": 32,
+        "pnl": 474.76
+      },
+      "DAY": {
+        "trades": 31,
+        "pnl": 465.39
+      },
+      "BLDR": {
+        "trades": 34,
+        "pnl": 433.35
+      },
+      "MGM": {
+        "trades": 70,
+        "pnl": 411.33000000000004
+      },
+      "HWM": {
+        "trades": 42,
+        "pnl": 392.97
+      },
+      "DE": {
+        "trades": 30,
+        "pnl": 370.11999999999995
+      },
+      "EXPE": {
+        "trades": 31,
+        "pnl": 368.16999999999996
+      },
+      "ALK": {
+        "trades": 59,
+        "pnl": 360.13
+      },
+      "WRB": {
+        "trades": 31,
+        "pnl": 343.15
+      }
+    },
+    "top_losers": {
+      "AMD": {
+        "trades": 32,
+        "pnl": -245.79999999999998
+      },
+      "ON": {
+        "trades": 39,
+        "pnl": -259.55
+      },
+      "ANET": {
+        "trades": 46,
+        "pnl": -260.88
+      },
+      "EL": {
+        "trades": 47,
+        "pnl": -263.17
+      },
+      "HAL": {
+        "trades": 82,
+        "pnl": -270.77
+      },
+      "APTV": {
+        "trades": 43,
+        "pnl": -274.67
+      },
+      "MRNA": {
+        "trades": 46,
+        "pnl": -371.65
+      },
+      "GEV": {
+        "trades": 28,
+        "pnl": -377.64
+      },
+      "FSLR": {
+        "trades": 29,
+        "pnl": -470.77
+      },
+      "ENPH": {
+        "trades": 39,
+        "pnl": -503.22999999999996
+      }
+    }
+  }
+}
